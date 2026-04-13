@@ -252,3 +252,5 @@ python main.py
 ```
 
 **Expected output:**
+<img width="1475" height="919" alt="image" src="https://github.com/user-attachments/assets/399cabe3-6f13-4765-88cd-54e774abf595" />
+
